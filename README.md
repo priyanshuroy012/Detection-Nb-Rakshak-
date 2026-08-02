@@ -24,9 +24,13 @@ Non-Accident	247	247	0.824	0.818	0.898	0.892
 
 Inference speed: 1.7ms preprocess + 10.4ms inference + 1.1ms postprocess = 13.2ms total per frame on Tesla T4 GPU (~75 FPS effective throughput).
 
-# Assessment: mAP50 of 91.1% and mAP50-95 of 90.8% place this model in the production-ready category by standard computer vision benchmarks. The accident class achieves higher precision (0.863) and recall (0.865) than the non-accident class, indicating the model is well-calibrated for the safety-critical detection task.
-6.2 Fire & Smoke Detection Model
-Dataset
+# Assessment: 
+mAP50 of 91.1% and mAP50-95 of 90.8% place this model in the production-ready category by standard computer vision benchmarks. The accident class achieves higher precision (0.863) and recall (0.865) than the non-accident class, indicating the model is well-calibrated for the safety-critical detection task.
+
+
+
+# Fire & Smoke Detection Model
+# Dataset
 Training dataset combines three sources: D-Fire dataset (GitHub: gaiasd/DFireDataset) — outdoor fire and smoke in surveillance-style imagery, already in YOLO annotation format; Roboflow Universe fire-smoke detection collections; and supplementary Kaggle fire detection datasets. Combined dataset classes: fire (class 0), other (class 1, fire-like non-fire objects including streetlights and headlights), smoke (class 2). The ‘other’ class was retained to reduce false positive rates from visually similar road-environment objects.
 
 # Architecture
