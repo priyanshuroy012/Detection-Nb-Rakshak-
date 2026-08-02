@@ -39,9 +39,12 @@ Model: YOLOv8s. Same training pipeline as crash model. Separate model file maint
 
 # Class Design Rationale
 # Class	What It Covers	Alert Behavior
-fire	Active flames — vehicle fires, roadside fires	SOS alert triggered
-smoke	Smoke clouds — post-crash, engine fire	SOS alert triggered
-other	Fire-like but not fire — lights, glare, sunsets	Detected internally, no alert sent
+--fire	Active flames 
+— vehicle fires, roadside fires	SOS alert triggered
+  smoke	Smoke clouds
+— post-crash, engine fire	SOS alert triggered
+  other	Fire-like but not fire 
+— lights, glare, sunsets	Detected internally, no alert sent
 
 
 #  Model Comparison & Combined System
